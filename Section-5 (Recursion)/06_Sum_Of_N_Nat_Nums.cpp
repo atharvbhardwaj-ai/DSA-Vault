@@ -24,9 +24,14 @@ int sumL(int n) {
 }
 
 int sumF (int n){
-    return n * (n + 1) / 2;
+    if(n <= 0) {
+        return 0;
+    }
+    else {
+        return (n / 2) * (n + 1);
+    }
 }
 
 int main() {
-    cout << sumL(8) <<"\n";
+    cout << sumR(8) <<"\n";
 }
